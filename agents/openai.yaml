@@ -1,0 +1,12 @@
+interface:
+  display_name: content radar
+  short_description: Give your Instagram page — it checks everything (bio, highlights, posts, formats, campaigns) plus Reddit/Instagram/YouTube trend research, and tells you what to post next. One click gives a reel idea, caption, things needed, and where your brand can comment.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
